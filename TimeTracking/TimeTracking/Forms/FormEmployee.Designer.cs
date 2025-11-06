@@ -34,8 +34,8 @@
             textBoxFullName = new TextBox();
             dateTimePickerHireDate = new DateTimePicker();
             textBoxEmail = new TextBox();
-            button1 = new Button();
-            button2 = new Button();
+            buttonSave = new Button();
+            buttonCancel = new Button();
             SuspendLayout();
             // 
             // label1
@@ -86,31 +86,33 @@
             textBoxEmail.Size = new Size(271, 39);
             textBoxEmail.TabIndex = 5;
             // 
-            // button1
+            // buttonSave
             // 
-            button1.Location = new Point(27, 249);
-            button1.Name = "button1";
-            button1.Size = new Size(150, 46);
-            button1.TabIndex = 6;
-            button1.Text = "Сохранить";
-            button1.UseVisualStyleBackColor = true;
+            buttonSave.Location = new Point(27, 249);
+            buttonSave.Name = "buttonSave";
+            buttonSave.Size = new Size(150, 46);
+            buttonSave.TabIndex = 6;
+            buttonSave.Text = "Сохранить";
+            buttonSave.UseVisualStyleBackColor = true;
+            buttonSave.Click += buttonSave_Click;
             // 
-            // button2
+            // buttonCancel
             // 
-            button2.Location = new Point(216, 249);
-            button2.Name = "button2";
-            button2.Size = new Size(150, 46);
-            button2.TabIndex = 7;
-            button2.Text = "Отмена";
-            button2.UseVisualStyleBackColor = true;
+            buttonCancel.Location = new Point(216, 249);
+            buttonCancel.Name = "buttonCancel";
+            buttonCancel.Size = new Size(150, 46);
+            buttonCancel.TabIndex = 7;
+            buttonCancel.Text = "Отмена";
+            buttonCancel.UseVisualStyleBackColor = true;
+            buttonCancel.Click += buttonCancel_Click;
             // 
             // FormEmployee
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(738, 322);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(buttonCancel);
+            Controls.Add(buttonSave);
             Controls.Add(textBoxEmail);
             Controls.Add(dateTimePickerHireDate);
             Controls.Add(textBoxFullName);
@@ -132,7 +134,7 @@
         private TextBox textBoxFullName;
         private DateTimePicker dateTimePickerHireDate;
         private TextBox textBoxEmail;
-        private Button button1;
-        private Button button2;
+        private Button buttonSave;
+        private Button buttonCancel;
     }
 }

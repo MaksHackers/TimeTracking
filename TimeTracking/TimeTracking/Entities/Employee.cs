@@ -16,7 +16,7 @@ public class Employee
     public DateTime HireDate { get; private set; }
     public string Email { get; private set; } = string.Empty;
 
-    public static Employee CreateEmployee(int id, string fullName, int positionId, int contractId, string email)
+    public static Employee CreateEmployee(int id, string fullName, int positionId, int contractId, DateTime hireDate,string email)
     {
         return new Employee
         {
@@ -24,7 +24,7 @@ public class Employee
             FullName = fullName,
             ContractId = contractId,
             PositionId = positionId,
-            HireDate = DateTime.Now,
+            HireDate = hireDate,
             Email = email
         };
     }

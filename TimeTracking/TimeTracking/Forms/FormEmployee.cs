@@ -1,14 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using TimeTracking.Entities;
+﻿using TimeTracking.Entities;
 using TimeTracking.Repositories;
+using TimeTracking.Repositories.Implementations;
 
 namespace TimeTracking.Forms
 {
@@ -30,13 +22,58 @@ namespace TimeTracking.Forms
                         throw new InvalidDataException(nameof(employee));
                     }
 
-
+                    textBoxFullName.Text = employee.FullName;
+                    dateTimePickerHireDate.Value = employee.HireDate;
+                    textBoxEmail.Text = employee.Email;
+                    _employeeId = value;
                 }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message, "Ошибка при получении данных", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
+            }
         }
-        }
-        public FormEmployee()
+        public FormEmployee(IEmployeeRepository employeeRepository)
         {
             InitializeComponent();
-        } 
+            _employeeRepository = employeeRepository ??
+                throw new ArgumentNullException(nameof(EmployeeRepository));
+        }
+
+        private void buttonSave_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(textBoxFullName.Text) || string.IsNullOrWhiteSpace(textBoxEmail.Text))
+                {
+                    throw new Exception("Имеются незаполненные поля");
+                }
+
+                if (_employeeId.HasValue)
+                {
+                    _employeeRepository.UpdateEmployee(CreateEmployee(_employeeId.Value));
+                } 
+                else
+                {
+                    _employeeRepository.CreateEmployee(CreateEmployee(0));
+                }
+
+                Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при сохранении", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void buttonCancel_Click(object sender, EventArgs e) => Close();
+
+        private Employee CreateEmployee(int id) => Employee.CreateEmployee(id,
+            textBoxFullName.Text, 
+            0,
+            0,
+            dateTimePickerHireDate.Value,
+            textBoxEmail.Text);
     }
 }
