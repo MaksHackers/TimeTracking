@@ -63,6 +63,46 @@ namespace TimeTracking.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _5895850 {
+            get {
+                object obj = ResourceManager.GetObject("5895850", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Empty_Recycle_Bin_Download_PNG_Image {
+            get {
+                object obj = ResourceManager.GetObject("Empty-Recycle-Bin-Download-PNG-Image", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Ic_add_circle_outline_48px_svg {
+            get {
+                object obj = ResourceManager.GetObject("Ic_add_circle_outline_48px.svg", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_plus_symbol_math_addition_flat_design_cross_medical_medicine {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-plus-symbol-math-addition-flat-design-cross-medical-medicine", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap ybd2wa4n1ewsbi1dstgb5aa72cw5icg7 {
             get {
                 object obj = ResourceManager.GetObject("ybd2wa4n1ewsbi1dstgb5aa72cw5icg7", resourceCulture);

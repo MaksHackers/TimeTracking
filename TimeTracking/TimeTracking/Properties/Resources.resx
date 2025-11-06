@@ -121,4 +121,16 @@
   <data name="ybd2wa4n1ewsbi1dstgb5aa72cw5icg7" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ybd2wa4n1ewsbi1dstgb5aa72cw5icg7.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="png-transparent-plus-symbol-math-addition-flat-design-cross-medical-medicine" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\png-transparent-plus-symbol-math-addition-flat-design-cross-medical-medicine.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Empty-Recycle-Bin-Download-PNG-Image" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Empty-Recycle-Bin-Download-PNG-Image.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Ic_add_circle_outline_48px.svg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Ic_add_circle_outline_48px.svg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="5895850" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\5895850.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>
