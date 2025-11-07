@@ -32,9 +32,9 @@
             buttonUpd = new Button();
             buttonDel = new Button();
             buttonAdd = new Button();
-            dataGridView1 = new DataGridView();
+            dataGridViewData = new DataGridView();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewData).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -43,18 +43,20 @@
             panel1.Controls.Add(buttonDel);
             panel1.Controls.Add(buttonAdd);
             panel1.Dock = DockStyle.Right;
-            panel1.Location = new Point(1087, 0);
+            panel1.Location = new Point(669, 0);
+            panel1.Margin = new Padding(2, 2, 2, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(288, 968);
+            panel1.Size = new Size(177, 605);
             panel1.TabIndex = 0;
             // 
             // buttonUpd
             // 
             buttonUpd.BackgroundImage = Properties.Resources._5895850;
             buttonUpd.BackgroundImageLayout = ImageLayout.Stretch;
-            buttonUpd.Location = new Point(42, 455);
+            buttonUpd.Location = new Point(26, 284);
+            buttonUpd.Margin = new Padding(2, 2, 2, 2);
             buttonUpd.Name = "buttonUpd";
-            buttonUpd.Size = new Size(201, 206);
+            buttonUpd.Size = new Size(124, 129);
             buttonUpd.TabIndex = 2;
             buttonUpd.UseVisualStyleBackColor = true;
             buttonUpd.Click += buttonUpd_Click;
@@ -63,9 +65,10 @@
             // 
             buttonDel.BackgroundImage = Properties.Resources.Empty_Recycle_Bin_Download_PNG_Image;
             buttonDel.BackgroundImageLayout = ImageLayout.Stretch;
-            buttonDel.Location = new Point(42, 247);
+            buttonDel.Location = new Point(26, 154);
+            buttonDel.Margin = new Padding(2, 2, 2, 2);
             buttonDel.Name = "buttonDel";
-            buttonDel.Size = new Size(201, 191);
+            buttonDel.Size = new Size(124, 119);
             buttonDel.TabIndex = 1;
             buttonDel.UseVisualStyleBackColor = true;
             buttonDel.Click += buttonDel_Click;
@@ -74,44 +77,47 @@
             // 
             buttonAdd.BackgroundImage = Properties.Resources.Ic_add_circle_outline_48px_svg;
             buttonAdd.BackgroundImageLayout = ImageLayout.Stretch;
-            buttonAdd.Location = new Point(42, 31);
+            buttonAdd.Location = new Point(26, 19);
+            buttonAdd.Margin = new Padding(2, 2, 2, 2);
             buttonAdd.Name = "buttonAdd";
-            buttonAdd.Size = new Size(201, 194);
+            buttonAdd.Size = new Size(124, 121);
             buttonAdd.TabIndex = 0;
             buttonAdd.UseVisualStyleBackColor = true;
             buttonAdd.Click += buttonAdd_Click;
             // 
-            // dataGridView1
+            // dataGridViewData
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AllowUserToDeleteRows = false;
-            dataGridView1.AllowUserToResizeColumns = false;
-            dataGridView1.AllowUserToResizeRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Dock = DockStyle.Fill;
-            dataGridView1.Location = new Point(0, 0);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersVisible = false;
-            dataGridView1.RowHeadersWidth = 82;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(1087, 968);
-            dataGridView1.TabIndex = 1;
+            dataGridViewData.AllowUserToAddRows = false;
+            dataGridViewData.AllowUserToDeleteRows = false;
+            dataGridViewData.AllowUserToResizeColumns = false;
+            dataGridViewData.AllowUserToResizeRows = false;
+            dataGridViewData.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewData.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewData.Dock = DockStyle.Fill;
+            dataGridViewData.Location = new Point(0, 0);
+            dataGridViewData.Margin = new Padding(2, 2, 2, 2);
+            dataGridViewData.MultiSelect = false;
+            dataGridViewData.Name = "dataGridViewData";
+            dataGridViewData.ReadOnly = true;
+            dataGridViewData.RowHeadersVisible = false;
+            dataGridViewData.RowHeadersWidth = 82;
+            dataGridViewData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dataGridViewData.Size = new Size(669, 605);
+            dataGridViewData.TabIndex = 1;
             // 
             // FormEmployees
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1375, 968);
-            Controls.Add(dataGridView1);
+            ClientSize = new Size(846, 605);
+            Controls.Add(dataGridViewData);
             Controls.Add(panel1);
+            Margin = new Padding(2, 2, 2, 2);
             Name = "FormEmployees";
             Text = "Сотрудники";
             Load += FormEmployees_Load;
             panel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewData).EndInit();
             ResumeLayout(false);
         }
 
@@ -121,6 +127,6 @@
         private Button buttonAdd;
         private Button buttonUpd;
         private Button buttonDel;
-        private DataGridView dataGridView1;
+        private DataGridView dataGridViewData;
     }
 }

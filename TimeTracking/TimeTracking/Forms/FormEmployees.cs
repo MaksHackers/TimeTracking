@@ -29,12 +29,27 @@ namespace TimeTracking.Forms
 
         private void FormEmployees_Load(object sender, EventArgs e)
         {
-
+            try
+            {
+                LoadList();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при загрузке", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void buttonAdd_Click(object sender, EventArgs e)
         {
-
+            try
+            {
+                _container.Resolve<FormEmployee>().ShowDialog();
+                LoadList();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при загрузке", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void buttonDel_Click(object sender, EventArgs e)
@@ -47,5 +62,6 @@ namespace TimeTracking.Forms
 
         }
 
+        private void LoadList() => dataGridViewData.DataSource = _employeeRepository.ReadEmployees();
     }
 }

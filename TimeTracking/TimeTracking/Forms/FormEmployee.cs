@@ -25,6 +25,7 @@ namespace TimeTracking.Forms
                     textBoxFullName.Text = employee.FullName;
                     dateTimePickerHireDate.Value = employee.HireDate;
                     textBoxEmail.Text = employee.Email;
+                    comboBoxPosition.SelectedIndex = employee.PositionId;
                     _employeeId = value;
                 }
                 catch (Exception ex)
@@ -70,9 +71,8 @@ namespace TimeTracking.Forms
         private void buttonCancel_Click(object sender, EventArgs e) => Close();
 
         private Employee CreateEmployee(int id) => Employee.CreateEmployee(id,
-            textBoxFullName.Text, 
-            0,
-            0,
+            textBoxFullName.Text,
+            comboBoxPosition.SelectedIndex,
             dateTimePickerHireDate.Value,
             textBoxEmail.Text);
     }

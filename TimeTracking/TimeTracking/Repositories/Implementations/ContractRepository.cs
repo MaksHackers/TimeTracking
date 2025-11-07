@@ -13,8 +13,21 @@ public class ContractRepository : IContractRepository
     {
     }
 
-    public IEnumerable<Contract> ReadContracts(string? client = null, int? managerId = null)
+    public void DeleteEmployee(int id)
     {
-        return []; 
+    }
+
+    public IEnumerable<Contract> ReadContracts()
+    {
+        return [];
+    }
+
+    public Contract ReadPositionById(int id)
+    {
+        return Contract.CreateContract(0, string.Empty, 0, null, 0);
+    }
+
+    public void UpdateEmployee(Contract contracts)
+    {
     }
 }
