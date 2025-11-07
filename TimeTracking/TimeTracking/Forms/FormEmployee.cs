@@ -35,11 +35,13 @@ namespace TimeTracking.Forms
                 }
             }
         }
-        public FormEmployee(IEmployeeRepository employeeRepository)
+        public FormEmployee(IEmployeeRepository employeeRepository,IPositionRepository positionRepository)
         {
             InitializeComponent();
             _employeeRepository = employeeRepository ??
                 throw new ArgumentNullException(nameof(EmployeeRepository));
+
+            comboBoxPosition.DataSource = positionRepository.ReadPositions();
         }
 
         private void buttonSave_Click(object sender, EventArgs e)

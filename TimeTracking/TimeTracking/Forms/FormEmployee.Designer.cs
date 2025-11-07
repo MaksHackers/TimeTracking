@@ -127,6 +127,7 @@
             // 
             // comboBoxPosition
             // 
+            comboBoxPosition.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxPosition.FormattingEnabled = true;
             comboBoxPosition.Location = new Point(127, 142);
             comboBoxPosition.Name = "comboBoxPosition";

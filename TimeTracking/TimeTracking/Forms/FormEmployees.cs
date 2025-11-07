@@ -54,14 +54,60 @@ namespace TimeTracking.Forms
 
         private void buttonDel_Click(object sender, EventArgs e)
         {
+            if (!TryGetIdentifierFromSelectedRow(out var findId))
+            {
+                return;
+            }
 
+            if (MessageBox.Show("Удалить запись?", "Удаление", MessageBoxButtons.YesNo) != DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                _employeeRepository.DeleteEmployee(findId);
+                LoadList();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при удалении", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void buttonUpd_Click(object sender, EventArgs e)
         {
+            if (!TryGetIdentifierFromSelectedRow(out var findId))
+            {
+                return;
+            }
 
+            try
+            {
+                var form = _container.Resolve<FormEmployee>();
+                form.Id = findId;
+                form.ShowDialog();
+                LoadList();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Ошибка при изменении", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void LoadList() => dataGridViewData.DataSource = _employeeRepository.ReadEmployees();
+
+        private bool TryGetIdentifierFromSelectedRow(out int id)
+        {
+            id = 0;
+            if (dataGridViewData.Rows.Count < 1)
+            {
+                MessageBox.Show("Нет выбранной записи", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+
+            id = Convert.ToInt32(dataGridViewData.SelectedRows[0].Cells["id"].Value);
+            return true;
+        }
     }
 }
