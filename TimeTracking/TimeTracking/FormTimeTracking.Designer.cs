@@ -30,7 +30,7 @@
         {
             menuStrip = new MenuStrip();
             справочникиToolStripMenuItem = new ToolStripMenuItem();
-            рабоToolStripMenuItem = new ToolStripMenuItem();
+            работникиToolStripMenuItem = new ToolStripMenuItem();
             должностиToolStripMenuItem = new ToolStripMenuItem();
             проектыToolStripMenuItem = new ToolStripMenuItem();
             операцииToolStripMenuItem = new ToolStripMenuItem();
@@ -53,16 +53,16 @@
             // 
             // справочникиToolStripMenuItem
             // 
-            справочникиToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { рабоToolStripMenuItem, должностиToolStripMenuItem, проектыToolStripMenuItem });
+            справочникиToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { работникиToolStripMenuItem, должностиToolStripMenuItem, проектыToolStripMenuItem });
             справочникиToolStripMenuItem.Name = "справочникиToolStripMenuItem";
             справочникиToolStripMenuItem.Size = new Size(117, 24);
             справочникиToolStripMenuItem.Text = "Справочники";
             // 
-            // рабоToolStripMenuItem
+            // работникиToolStripMenuItem
             // 
-            рабоToolStripMenuItem.Name = "рабоToolStripMenuItem";
-            рабоToolStripMenuItem.Size = new Size(224, 26);
-            рабоToolStripMenuItem.Text = "Работники";
+            работникиToolStripMenuItem.Name = "работникиToolStripMenuItem";
+            работникиToolStripMenuItem.Size = new Size(224, 26);
+            работникиToolStripMenuItem.Text = "Работники";
             // 
             // должностиToolStripMenuItem
             // 
@@ -125,7 +125,7 @@
 
         private MenuStrip menuStrip;
         private ToolStripMenuItem справочникиToolStripMenuItem;
-        private ToolStripMenuItem рабоToolStripMenuItem;
+        private ToolStripMenuItem работникиToolStripMenuItem;
         private ToolStripMenuItem операцииToolStripMenuItem;
         private ToolStripMenuItem отчетыToolStripMenuItem;
         private ToolStripMenuItem должностиToolStripMenuItem;
