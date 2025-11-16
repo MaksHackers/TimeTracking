@@ -24,7 +24,7 @@ public class ContractRepository : IContractRepository
 
     public Contract ReadPositionById(int id)
     {
-        return Contract.CreateEntity(0, string.Empty, 0, null, 0);
+        return Contract.CreateEntity(0, string.Empty, 0, null, null, 0);
     }
 
     public void UpdateEmployee(Contract contracts)

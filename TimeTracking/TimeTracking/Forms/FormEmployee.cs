@@ -48,7 +48,9 @@ namespace TimeTracking.Forms
         {
             try
             {
-                if (string.IsNullOrWhiteSpace(textBoxFullName.Text) || string.IsNullOrWhiteSpace(textBoxEmail.Text))
+                if (string.IsNullOrWhiteSpace(textBoxFullName.Text) 
+                    || string.IsNullOrWhiteSpace(textBoxEmail.Text) 
+                    || comboBoxPosition.SelectedIndex < 1)
                 {
                     throw new Exception("Имеются незаполненные поля");
                 }

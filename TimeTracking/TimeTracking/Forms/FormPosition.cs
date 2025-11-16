@@ -53,9 +53,28 @@ namespace TimeTracking.Forms
 
         private void buttonSave_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrEmpty(textBoxName.Text)
+                || string.IsNullOrEmpty(textBoxDescription.Text)
+                || string.IsNullOrEmpty(textBoxSalary.Text)) 
+            {
+                throw new Exception("Имеются незаполненные поля");
+            }
 
+            if (_positionId.HasValue)
+            {
+                _positionRepository.UpdatePosition(CreatePosition(_positionId.Value));
+            }
+            else
+            {
+                _positionRepository.CreatePosition(CreatePosition(_positionId.Value));
+            }
+
+            Close();
         }
 
         private void buttonCancel_Click(object sender, EventArgs e) => Close();
+
+        private Position CreatePosition(int id) =>
+            Position.CreateEntity(id, textBoxName.Text, textBoxDescription.Text, int.Parse(textBoxSalary.Text));
     }
 }
