@@ -11,7 +11,7 @@ public class Project
     public DateTime? EndDate { get; private set; }
     public ProjectType Type { get; private set; }
 
-    public static Project CreateProject(int id, string name, int contractId, DateTime endDate, ProjectType type)
+    public static Project CreateEntity(int id, string name, int contractId, DateTime endDate, ProjectType type)
     {
         return new Project
         {

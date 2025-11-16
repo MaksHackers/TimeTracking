@@ -14,7 +14,7 @@ public class EmployeeRepository : IEmployeeRepository
 
     public Employee ReadEmployeeById(int id)
     {
-        return Employee.CreateEmployee(0, string.Empty, 0, DateTime.MinValue, string.Empty);
+        return Employee.CreateEntity(0, string.Empty, 0, DateTime.MinValue, string.Empty);
     }
 
     public IEnumerable<Employee> ReadEmployees()

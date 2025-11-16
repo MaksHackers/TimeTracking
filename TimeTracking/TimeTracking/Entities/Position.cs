@@ -13,7 +13,7 @@ public class Position
     public string Description { get; private set; } = string.Empty;
     public int Salary { get; private set; }
 
-    public static Position CreatePosition(int id, string name, string description, int salary)
+    public static Position CreateEntity(int id, string name, string description, int salary)
     {
         return new Position
         {

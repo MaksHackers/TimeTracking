@@ -72,7 +72,7 @@ namespace TimeTracking.Forms
 
         private void buttonCancel_Click(object sender, EventArgs e) => Close();
 
-        private Employee CreateEmployee(int id) => Employee.CreateEmployee(id,
+        private Employee CreateEmployee(int id) => Employee.CreateEntity(id,
             textBoxFullName.Text,
             comboBoxPosition.SelectedIndex,
             dateTimePickerHireDate.Value,

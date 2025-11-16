@@ -8,7 +8,7 @@ public class ContractEmployee
     public int EmployeeId { get; private set; }
     public ProjectPosition Position { get; private set; }
 
-    public static ContractEmployee CreateContract(int contractId, int employeeId, ProjectPosition position)
+    public static ContractEmployee CreateEntity(int contractId, int employeeId, ProjectPosition position)
     {
         return new ContractEmployee
         {

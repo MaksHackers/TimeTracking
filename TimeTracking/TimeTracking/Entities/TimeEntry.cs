@@ -10,7 +10,7 @@ public class TimeEntry
     public decimal Hours { get; private set; }
     public ActivityType Type { get; private set; }
 
-    public static TimeEntry CreateTimeEntry(int id, int employeeId, int contractId, decimal hours, ActivityType type)
+    public static TimeEntry CreateEntity(int id, int employeeId, int contractId, decimal hours, ActivityType type)
     {
         return new TimeEntry
         {

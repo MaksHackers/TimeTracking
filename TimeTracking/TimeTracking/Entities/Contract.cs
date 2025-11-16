@@ -8,7 +8,7 @@ public class Contract
     public List<Employee> EmployeesId { get; private set; }
     public decimal Budget { get; private set; }
 
-    public static Contract CreateContract(int id, string client, int managerId, List<Employee> employeesId,decimal budget)
+    public static Contract CreateEntity(int id, string client, int managerId, List<Employee> employeesId,decimal budget)
     {
         return new Contract
         {

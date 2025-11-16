@@ -19,7 +19,7 @@ public class PositionRepository : IPositionRepository
 
     public Position ReadPositionById(int id)
     {
-        return Position.CreatePosition(0, string.Empty, string.Empty, 0);
+        return Position.CreateEntity(0, string.Empty, string.Empty, 0);
     }
 
     public IEnumerable<Position> ReadPositions()

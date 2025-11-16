@@ -20,6 +20,6 @@ public class TimeEntryRepository : ITimeEntryRepository
 
     public TimeEntry ReadPositionById(int id)
     {
-        return TimeEntry.CreateTimeEntry(0, 0, 0, 0, ActivityType.None);
+        return TimeEntry.CreateEntity(0, 0, 0, 0, ActivityType.None);
     }
 }
