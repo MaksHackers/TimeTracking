@@ -8,18 +8,16 @@ public class Project
     public string Name { get; private set; } = string.Empty;
     public int ContractId { get; private set; }
     public DateTime StartDate { get; private set; }
-    public DateTime? EndDate { get; private set; }
     public ProjectType Type { get; private set; }
 
-    public static Project CreateEntity(int id, string name, int contractId, DateTime endDate, ProjectType type)
+    public static Project CreateEntity(int id, string name, int contractId, DateTime startDate, ProjectType type)
     {
         return new Project
         {
             Id = id,
             Name = name,
             ContractId = contractId,
-            StartDate = DateTime.Now, 
-            EndDate = endDate,
+            StartDate = startDate, 
             Type = type
         };
     }
