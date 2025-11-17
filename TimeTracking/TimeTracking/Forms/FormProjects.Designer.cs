@@ -76,6 +76,7 @@
             buttonUpd.Size = new Size(202, 206);
             buttonUpd.TabIndex = 2;
             buttonUpd.UseVisualStyleBackColor = true;
+            buttonUpd.Click += buttonUpd_Click;
             // 
             // buttonDel
             // 
@@ -86,6 +87,7 @@
             buttonDel.Size = new Size(202, 190);
             buttonDel.TabIndex = 1;
             buttonDel.UseVisualStyleBackColor = true;
+            buttonDel.Click += buttonDel_Click;
             // 
             // buttonAdd
             // 
@@ -96,6 +98,7 @@
             buttonAdd.Size = new Size(202, 194);
             buttonAdd.TabIndex = 0;
             buttonAdd.UseVisualStyleBackColor = true;
+            buttonAdd.Click += buttonAdd_Click;
             // 
             // FormProjects
             // 
@@ -106,6 +109,7 @@
             Controls.Add(panel1);
             Name = "FormProjects";
             Text = "Проекты";
+            Load += FormProjects_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridViewData).EndInit();
             panel1.ResumeLayout(false);
             ResumeLayout(false);

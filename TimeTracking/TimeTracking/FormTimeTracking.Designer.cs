@@ -30,13 +30,13 @@
         {
             menuStrip = new MenuStrip();
             справочникиToolStripMenuItem = new ToolStripMenuItem();
-            работникиToolStripMenuItem = new ToolStripMenuItem();
-            должностиToolStripMenuItem = new ToolStripMenuItem();
-            проектыToolStripMenuItem = new ToolStripMenuItem();
+            EmployeesToolStripMenuItem = new ToolStripMenuItem();
+            PositionsToolStripMenuItem = new ToolStripMenuItem();
+            ProjectsToolStripMenuItem = new ToolStripMenuItem();
             операцииToolStripMenuItem = new ToolStripMenuItem();
             контрактыToolStripMenuItem = new ToolStripMenuItem();
-            отчетыToolStripMenuItem = new ToolStripMenuItem();
             созданиеДоговораToolStripMenuItem = new ToolStripMenuItem();
+            отчетыToolStripMenuItem = new ToolStripMenuItem();
             menuStrip.SuspendLayout();
             SuspendLayout();
             // 
@@ -46,72 +46,73 @@
             menuStrip.Items.AddRange(new ToolStripItem[] { справочникиToolStripMenuItem, операцииToolStripMenuItem, отчетыToolStripMenuItem });
             menuStrip.Location = new Point(0, 0);
             menuStrip.Name = "menuStrip";
-            menuStrip.Padding = new Padding(4, 1, 0, 1);
-            menuStrip.Size = new Size(914, 26);
+            menuStrip.Size = new Size(1485, 42);
             menuStrip.TabIndex = 0;
             menuStrip.Text = "menuStrip1";
             // 
             // справочникиToolStripMenuItem
             // 
-            справочникиToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { работникиToolStripMenuItem, должностиToolStripMenuItem, проектыToolStripMenuItem });
+            справочникиToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { EmployeesToolStripMenuItem, PositionsToolStripMenuItem, ProjectsToolStripMenuItem });
             справочникиToolStripMenuItem.Name = "справочникиToolStripMenuItem";
-            справочникиToolStripMenuItem.Size = new Size(117, 24);
+            справочникиToolStripMenuItem.Size = new Size(184, 38);
             справочникиToolStripMenuItem.Text = "Справочники";
             // 
-            // работникиToolStripMenuItem
+            // EmployeesToolStripMenuItem
             // 
-            работникиToolStripMenuItem.Name = "работникиToolStripMenuItem";
-            работникиToolStripMenuItem.Size = new Size(224, 26);
-            работникиToolStripMenuItem.Text = "Работники";
+            EmployeesToolStripMenuItem.Name = "EmployeesToolStripMenuItem";
+            EmployeesToolStripMenuItem.Size = new Size(359, 44);
+            EmployeesToolStripMenuItem.Text = "Работники";
+            EmployeesToolStripMenuItem.Click += EmployeesToolStripMenuItem_Click;
             // 
-            // должностиToolStripMenuItem
+            // PositionsToolStripMenuItem
             // 
-            должностиToolStripMenuItem.Name = "должностиToolStripMenuItem";
-            должностиToolStripMenuItem.Size = new Size(224, 26);
-            должностиToolStripMenuItem.Text = "Должности";
+            PositionsToolStripMenuItem.Name = "PositionsToolStripMenuItem";
+            PositionsToolStripMenuItem.Size = new Size(359, 44);
+            PositionsToolStripMenuItem.Text = "Должности";
+            PositionsToolStripMenuItem.Click += PositionsToolStripMenuItem_Click;
             // 
-            // проектыToolStripMenuItem
+            // ProjectsToolStripMenuItem
             // 
-            проектыToolStripMenuItem.Name = "проектыToolStripMenuItem";
-            проектыToolStripMenuItem.Size = new Size(224, 26);
-            проектыToolStripMenuItem.Text = "Проекты";
+            ProjectsToolStripMenuItem.Name = "ProjectsToolStripMenuItem";
+            ProjectsToolStripMenuItem.Size = new Size(359, 44);
+            ProjectsToolStripMenuItem.Text = "Проекты";
+            ProjectsToolStripMenuItem.Click += ProjectsToolStripMenuItem_Click;
             // 
             // операцииToolStripMenuItem
             // 
             операцииToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { контрактыToolStripMenuItem, созданиеДоговораToolStripMenuItem });
             операцииToolStripMenuItem.Name = "операцииToolStripMenuItem";
-            операцииToolStripMenuItem.Size = new Size(95, 24);
+            операцииToolStripMenuItem.Size = new Size(147, 38);
             операцииToolStripMenuItem.Text = "Операции";
             // 
             // контрактыToolStripMenuItem
             // 
             контрактыToolStripMenuItem.Name = "контрактыToolStripMenuItem";
-            контрактыToolStripMenuItem.Size = new Size(229, 26);
+            контрактыToolStripMenuItem.Size = new Size(363, 44);
             контрактыToolStripMenuItem.Text = "Списание времени";
-            // 
-            // отчетыToolStripMenuItem
-            // 
-            отчетыToolStripMenuItem.Name = "отчетыToolStripMenuItem";
-            отчетыToolStripMenuItem.Size = new Size(73, 24);
-            отчетыToolStripMenuItem.Text = "Отчеты";
             // 
             // созданиеДоговораToolStripMenuItem
             // 
             созданиеДоговораToolStripMenuItem.Name = "созданиеДоговораToolStripMenuItem";
-            созданиеДоговораToolStripMenuItem.Size = new Size(229, 26);
+            созданиеДоговораToolStripMenuItem.Size = new Size(363, 44);
             созданиеДоговораToolStripMenuItem.Text = "Создание договора";
+            // 
+            // отчетыToolStripMenuItem
+            // 
+            отчетыToolStripMenuItem.Name = "отчетыToolStripMenuItem";
+            отчетыToolStripMenuItem.Size = new Size(116, 38);
+            отчетыToolStripMenuItem.Text = "Отчеты";
             // 
             // FormTimeTracking
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.ybd2wa4n1ewsbi1dstgb5aa72cw5icg7;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(914, 518);
+            ClientSize = new Size(1485, 829);
             Controls.Add(menuStrip);
             DoubleBuffered = true;
             MainMenuStrip = menuStrip;
-            Margin = new Padding(2, 2, 2, 2);
             Name = "FormTimeTracking";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Учет времени";
@@ -125,11 +126,11 @@
 
         private MenuStrip menuStrip;
         private ToolStripMenuItem справочникиToolStripMenuItem;
-        private ToolStripMenuItem работникиToolStripMenuItem;
+        private ToolStripMenuItem EmployeesToolStripMenuItem;
         private ToolStripMenuItem операцииToolStripMenuItem;
         private ToolStripMenuItem отчетыToolStripMenuItem;
-        private ToolStripMenuItem должностиToolStripMenuItem;
-        private ToolStripMenuItem проектыToolStripMenuItem;
+        private ToolStripMenuItem PositionsToolStripMenuItem;
+        private ToolStripMenuItem ProjectsToolStripMenuItem;
         private ToolStripMenuItem контрактыToolStripMenuItem;
         private ToolStripMenuItem созданиеДоговораToolStripMenuItem;
     }
