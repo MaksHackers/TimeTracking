@@ -55,7 +55,7 @@ namespace TimeTracking.Forms
         private void buttonSave_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrEmpty(textBoxName.Text)
-                || comboBoxProjectType.SelectedIndex < 1)
+                || comboBoxProjectType.SelectedIndex < 0)
             {
                 throw new Exception("Имеются незаполненные поля");
             }
