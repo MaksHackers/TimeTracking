@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            comboBoxPosition = new ComboBox();
+            comboBoxProjectType = new ComboBox();
             label4 = new Label();
             buttonCancel = new Button();
             buttonSave = new Button();
@@ -38,15 +38,15 @@
             label1 = new Label();
             SuspendLayout();
             // 
-            // comboBoxPosition
+            // comboBoxProjectType
             // 
-            comboBoxPosition.DropDownStyle = ComboBoxStyle.DropDownList;
-            comboBoxPosition.FormattingEnabled = true;
-            comboBoxPosition.Location = new Point(205, 160);
-            comboBoxPosition.Margin = new Padding(5);
-            comboBoxPosition.Name = "comboBoxPosition";
-            comboBoxPosition.Size = new Size(270, 40);
-            comboBoxPosition.TabIndex = 19;
+            comboBoxProjectType.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxProjectType.FormattingEnabled = true;
+            comboBoxProjectType.Location = new Point(205, 160);
+            comboBoxProjectType.Margin = new Padding(5);
+            comboBoxProjectType.Name = "comboBoxProjectType";
+            comboBoxProjectType.Size = new Size(270, 40);
+            comboBoxProjectType.TabIndex = 19;
             // 
             // label4
             // 
@@ -66,6 +66,7 @@
             buttonCancel.TabIndex = 17;
             buttonCancel.Text = "Отмена";
             buttonCancel.UseVisualStyleBackColor = true;
+            buttonCancel.Click += buttonCancel_Click;
             // 
             // buttonSave
             // 
@@ -75,6 +76,7 @@
             buttonSave.TabIndex = 16;
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = true;
+            buttonSave.Click += buttonSave_Click;
             // 
             // dateTimePickerStartDate
             // 
@@ -113,7 +115,7 @@
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(810, 321);
-            Controls.Add(comboBoxPosition);
+            Controls.Add(comboBoxProjectType);
             Controls.Add(label4);
             Controls.Add(buttonCancel);
             Controls.Add(buttonSave);
@@ -129,7 +131,7 @@
 
         #endregion
 
-        private ComboBox comboBoxPosition;
+        private ComboBox comboBoxProjectType;
         private Label label4;
         private Button buttonCancel;
         private Button buttonSave;
