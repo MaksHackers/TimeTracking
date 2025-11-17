@@ -32,10 +32,8 @@
             label4 = new Label();
             buttonCancel = new Button();
             buttonSave = new Button();
-            textBoxContractId = new TextBox();
             dateTimePickerStartDate = new DateTimePicker();
             textBoxName = new TextBox();
-            label3 = new Label();
             label2 = new Label();
             label1 = new Label();
             SuspendLayout();
@@ -44,7 +42,7 @@
             // 
             comboBoxPosition.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxPosition.FormattingEnabled = true;
-            comboBoxPosition.Location = new Point(205, 221);
+            comboBoxPosition.Location = new Point(205, 160);
             comboBoxPosition.Margin = new Padding(5);
             comboBoxPosition.Name = "comboBoxPosition";
             comboBoxPosition.Size = new Size(270, 40);
@@ -53,7 +51,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(27, 224);
+            label4.Location = new Point(27, 163);
             label4.Margin = new Padding(5, 0, 5, 0);
             label4.Name = "label4";
             label4.Size = new Size(151, 32);
@@ -62,7 +60,7 @@
             // 
             // buttonCancel
             // 
-            buttonCancel.Location = new Point(205, 314);
+            buttonCancel.Location = new Point(205, 253);
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new Size(150, 46);
             buttonCancel.TabIndex = 17;
@@ -71,19 +69,12 @@
             // 
             // buttonSave
             // 
-            buttonSave.Location = new Point(27, 314);
+            buttonSave.Location = new Point(27, 253);
             buttonSave.Name = "buttonSave";
             buttonSave.Size = new Size(150, 46);
             buttonSave.TabIndex = 16;
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = true;
-            // 
-            // textBoxContractId
-            // 
-            textBoxContractId.Location = new Point(205, 152);
-            textBoxContractId.Name = "textBoxContractId";
-            textBoxContractId.Size = new Size(270, 39);
-            textBoxContractId.TabIndex = 15;
             // 
             // dateTimePickerStartDate
             // 
@@ -98,15 +89,6 @@
             textBoxName.Name = "textBoxName";
             textBoxName.Size = new Size(270, 39);
             textBoxName.TabIndex = 13;
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(27, 157);
-            label3.Name = "label3";
-            label3.Size = new Size(114, 32);
-            label3.TabIndex = 12;
-            label3.Text = "Контракт";
             // 
             // label2
             // 
@@ -130,15 +112,13 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(811, 387);
+            ClientSize = new Size(810, 321);
             Controls.Add(comboBoxPosition);
             Controls.Add(label4);
             Controls.Add(buttonCancel);
             Controls.Add(buttonSave);
-            Controls.Add(textBoxContractId);
             Controls.Add(dateTimePickerStartDate);
             Controls.Add(textBoxName);
-            Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "FormProject";
@@ -153,10 +133,8 @@
         private Label label4;
         private Button buttonCancel;
         private Button buttonSave;
-        private TextBox textBoxContractId;
         private DateTimePicker dateTimePickerStartDate;
         private TextBox textBoxName;
-        private Label label3;
         private Label label2;
         private Label label1;
     }

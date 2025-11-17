@@ -20,7 +20,7 @@ public class ProjectRepository : IProjectRepository
 
     public Project ReadProjectById(int id)
     {
-        return Project.CreateEntity(0, string.Empty, 0, DateTime.MinValue, ProjectType.NewProducts);
+        return Project.CreateEntity(0, string.Empty, DateTime.MinValue, ProjectType.NewProducts);
     }
 
     public IEnumerable<Project> ReadProjects()

@@ -6,17 +6,15 @@ public class Project
 {
     public int Id { get; private set; }
     public string Name { get; private set; } = string.Empty;
-    public int ContractId { get; private set; }
     public DateTime StartDate { get; private set; }
     public ProjectType Type { get; private set; }
 
-    public static Project CreateEntity(int id, string name, int contractId, DateTime startDate, ProjectType type)
+    public static Project CreateEntity(int id, string name, DateTime startDate, ProjectType type)
     {
         return new Project
         {
             Id = id,
             Name = name,
-            ContractId = contractId,
             StartDate = startDate, 
             Type = type
         };
