@@ -66,7 +66,7 @@ namespace TimeTracking.Forms
             }
             else
             {
-                _projectRepository.CreateProject(CreateProject(_projectId.Value));
+                _projectRepository.CreateProject(CreateProject(0));
             }
 
             Close();

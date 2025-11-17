@@ -66,7 +66,7 @@ namespace TimeTracking.Forms
             }
             else
             {
-                _positionRepository.CreatePosition(CreatePosition(_positionId.Value));
+                _positionRepository.CreatePosition(CreatePosition(0));
             }
 
             Close();
