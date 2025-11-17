@@ -40,10 +40,10 @@
             // 
             // buttonCancel
             // 
-            buttonCancel.Location = new Point(121, 158);
-            buttonCancel.Margin = new Padding(2);
+            buttonCancel.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            buttonCancel.Location = new Point(211, 346);
             buttonCancel.Name = "buttonCancel";
-            buttonCancel.Size = new Size(92, 29);
+            buttonCancel.Size = new Size(150, 46);
             buttonCancel.TabIndex = 9;
             buttonCancel.Text = "Отмена";
             buttonCancel.UseVisualStyleBackColor = true;
@@ -51,10 +51,10 @@
             // 
             // buttonSave
             // 
-            buttonSave.Location = new Point(11, 158);
-            buttonSave.Margin = new Padding(2);
+            buttonSave.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            buttonSave.Location = new Point(32, 346);
             buttonSave.Name = "buttonSave";
-            buttonSave.Size = new Size(92, 29);
+            buttonSave.Size = new Size(150, 46);
             buttonSave.TabIndex = 8;
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = true;
@@ -63,56 +63,63 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(29, 29);
+            label1.Location = new Point(47, 46);
+            label1.Margin = new Padding(5, 0, 5, 0);
             label1.Name = "label1";
-            label1.Size = new Size(77, 20);
+            label1.Size = new Size(120, 32);
             label1.TabIndex = 10;
             label1.Text = "Название";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(29, 66);
+            label2.Location = new Point(47, 106);
+            label2.Margin = new Padding(5, 0, 5, 0);
             label2.Name = "label2";
-            label2.Size = new Size(79, 20);
+            label2.Size = new Size(124, 32);
             label2.TabIndex = 11;
             label2.Text = "Описание";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(29, 104);
+            label3.Location = new Point(47, 241);
+            label3.Margin = new Padding(5, 0, 5, 0);
             label3.Name = "label3";
-            label3.Size = new Size(73, 20);
+            label3.Size = new Size(114, 32);
             label3.TabIndex = 12;
             label3.Text = "Зарплата";
             // 
             // textBoxName
             // 
-            textBoxName.Location = new Point(121, 26);
+            textBoxName.Location = new Point(241, 46);
+            textBoxName.Margin = new Padding(5, 5, 5, 5);
             textBoxName.Name = "textBoxName";
-            textBoxName.Size = new Size(125, 27);
+            textBoxName.Size = new Size(342, 39);
             textBoxName.TabIndex = 13;
             // 
             // textBoxDescription
             // 
-            textBoxDescription.Location = new Point(121, 63);
+            textBoxDescription.Location = new Point(241, 105);
+            textBoxDescription.Margin = new Padding(5, 5, 5, 5);
+            textBoxDescription.Multiline = true;
             textBoxDescription.Name = "textBoxDescription";
-            textBoxDescription.Size = new Size(125, 27);
+            textBoxDescription.Size = new Size(342, 111);
             textBoxDescription.TabIndex = 14;
             // 
             // textBoxSalary
             // 
-            textBoxSalary.Location = new Point(121, 101);
+            textBoxSalary.Location = new Point(241, 241);
+            textBoxSalary.Margin = new Padding(5, 5, 5, 5);
             textBoxSalary.Name = "textBoxSalary";
-            textBoxSalary.Size = new Size(125, 27);
+            textBoxSalary.Size = new Size(342, 39);
             textBoxSalary.TabIndex = 15;
             // 
             // FormPosition
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(430, 199);
+            ClientSize = new Size(644, 420);
             Controls.Add(textBoxSalary);
             Controls.Add(textBoxDescription);
             Controls.Add(textBoxName);
@@ -121,6 +128,7 @@
             Controls.Add(label1);
             Controls.Add(buttonCancel);
             Controls.Add(buttonSave);
+            Margin = new Padding(5, 5, 5, 5);
             Name = "FormPosition";
             Text = "Должность";
             ResumeLayout(false);

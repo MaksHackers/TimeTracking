@@ -105,7 +105,7 @@
             Controls.Add(dataGridViewData);
             Controls.Add(panel1);
             Name = "FormProjects";
-            Text = "FormProjects";
+            Text = "Проекты";
             ((System.ComponentModel.ISupportInitialize)dataGridViewData).EndInit();
             panel1.ResumeLayout(false);
             ResumeLayout(false);

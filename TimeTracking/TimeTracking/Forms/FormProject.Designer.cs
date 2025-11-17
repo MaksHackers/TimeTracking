@@ -60,7 +60,8 @@
             // 
             // buttonCancel
             // 
-            buttonCancel.Location = new Point(205, 253);
+            buttonCancel.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            buttonCancel.Location = new Point(205, 265);
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new Size(150, 46);
             buttonCancel.TabIndex = 17;
@@ -70,7 +71,8 @@
             // 
             // buttonSave
             // 
-            buttonSave.Location = new Point(27, 253);
+            buttonSave.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            buttonSave.Location = new Point(27, 265);
             buttonSave.Name = "buttonSave";
             buttonSave.Size = new Size(150, 46);
             buttonSave.TabIndex = 16;
@@ -114,7 +116,7 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(810, 321);
+            ClientSize = new Size(810, 333);
             Controls.Add(comboBoxProjectType);
             Controls.Add(label4);
             Controls.Add(buttonCancel);
