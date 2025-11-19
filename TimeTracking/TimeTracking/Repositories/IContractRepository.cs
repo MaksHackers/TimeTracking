@@ -9,5 +9,5 @@ public interface IContractRepository
 
     void CreateContract(Contract contract);
 
-    void DeleteEmployee(int id);
+    void DeleteContract(int id);
 }

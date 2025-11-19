@@ -47,7 +47,7 @@ namespace TimeTracking.Forms
                     activityType |= (ActivityType)elem;
                 }
 
-                _timeEntryRepository.CreateTimeEntry(TimeEntry.CreateEntity(0, 
+                _timeEntryRepository.CreateTimeEntry(TimeEntry.CreateOperation(0, 
                     (int)comboBoxEmployee.SelectedValue!, 
                     (int)comboBoxContract.SelectedValue!, 
                     decimal.Parse(textBoxHours.Text), activityType));

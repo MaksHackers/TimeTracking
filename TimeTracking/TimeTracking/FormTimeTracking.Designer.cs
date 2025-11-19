@@ -34,8 +34,8 @@
             PositionsToolStripMenuItem = new ToolStripMenuItem();
             ProjectsToolStripMenuItem = new ToolStripMenuItem();
             операцииToolStripMenuItem = new ToolStripMenuItem();
-            контрактыToolStripMenuItem = new ToolStripMenuItem();
-            созданиеДоговораToolStripMenuItem = new ToolStripMenuItem();
+            TimeEntriesToolStripMenuItem = new ToolStripMenuItem();
+            ContractsToolStripMenuItem = new ToolStripMenuItem();
             отчетыToolStripMenuItem = new ToolStripMenuItem();
             menuStrip.SuspendLayout();
             SuspendLayout();
@@ -60,42 +60,44 @@
             // EmployeesToolStripMenuItem
             // 
             EmployeesToolStripMenuItem.Name = "EmployeesToolStripMenuItem";
-            EmployeesToolStripMenuItem.Size = new Size(359, 44);
+            EmployeesToolStripMenuItem.Size = new Size(272, 44);
             EmployeesToolStripMenuItem.Text = "Работники";
             EmployeesToolStripMenuItem.Click += EmployeesToolStripMenuItem_Click;
             // 
             // PositionsToolStripMenuItem
             // 
             PositionsToolStripMenuItem.Name = "PositionsToolStripMenuItem";
-            PositionsToolStripMenuItem.Size = new Size(359, 44);
+            PositionsToolStripMenuItem.Size = new Size(272, 44);
             PositionsToolStripMenuItem.Text = "Должности";
             PositionsToolStripMenuItem.Click += PositionsToolStripMenuItem_Click;
             // 
             // ProjectsToolStripMenuItem
             // 
             ProjectsToolStripMenuItem.Name = "ProjectsToolStripMenuItem";
-            ProjectsToolStripMenuItem.Size = new Size(359, 44);
+            ProjectsToolStripMenuItem.Size = new Size(272, 44);
             ProjectsToolStripMenuItem.Text = "Проекты";
             ProjectsToolStripMenuItem.Click += ProjectsToolStripMenuItem_Click;
             // 
             // операцииToolStripMenuItem
             // 
-            операцииToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { контрактыToolStripMenuItem, созданиеДоговораToolStripMenuItem });
+            операцииToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { TimeEntriesToolStripMenuItem, ContractsToolStripMenuItem });
             операцииToolStripMenuItem.Name = "операцииToolStripMenuItem";
             операцииToolStripMenuItem.Size = new Size(147, 38);
             операцииToolStripMenuItem.Text = "Операции";
             // 
-            // контрактыToolStripMenuItem
+            // TimeEntriesToolStripMenuItem
             // 
-            контрактыToolStripMenuItem.Name = "контрактыToolStripMenuItem";
-            контрактыToolStripMenuItem.Size = new Size(363, 44);
-            контрактыToolStripMenuItem.Text = "Списание времени";
+            TimeEntriesToolStripMenuItem.Name = "TimeEntriesToolStripMenuItem";
+            TimeEntriesToolStripMenuItem.Size = new Size(363, 44);
+            TimeEntriesToolStripMenuItem.Text = "Списание времени";
+            TimeEntriesToolStripMenuItem.Click += TimeEntriesToolStripMenuItem_Click;
             // 
-            // созданиеДоговораToolStripMenuItem
+            // ContractsToolStripMenuItem
             // 
-            созданиеДоговораToolStripMenuItem.Name = "созданиеДоговораToolStripMenuItem";
-            созданиеДоговораToolStripMenuItem.Size = new Size(363, 44);
-            созданиеДоговораToolStripMenuItem.Text = "Создание договора";
+            ContractsToolStripMenuItem.Name = "ContractsToolStripMenuItem";
+            ContractsToolStripMenuItem.Size = new Size(363, 44);
+            ContractsToolStripMenuItem.Text = "Создание договора";
+            ContractsToolStripMenuItem.Click += ContractsToolStripMenuItem_Click;
             // 
             // отчетыToolStripMenuItem
             // 
@@ -131,7 +133,7 @@
         private ToolStripMenuItem отчетыToolStripMenuItem;
         private ToolStripMenuItem PositionsToolStripMenuItem;
         private ToolStripMenuItem ProjectsToolStripMenuItem;
-        private ToolStripMenuItem контрактыToolStripMenuItem;
-        private ToolStripMenuItem созданиеДоговораToolStripMenuItem;
+        private ToolStripMenuItem TimeEntriesToolStripMenuItem;
+        private ToolStripMenuItem ContractsToolStripMenuItem;
     }
 }

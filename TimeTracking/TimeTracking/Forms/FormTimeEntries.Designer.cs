@@ -72,6 +72,7 @@
             buttonAdd.Size = new Size(202, 194);
             buttonAdd.TabIndex = 0;
             buttonAdd.UseVisualStyleBackColor = true;
+            buttonAdd.Click += buttonAdd_Click;
             // 
             // FormTimeEntries
             // 
@@ -82,6 +83,7 @@
             Controls.Add(panel1);
             Name = "FormTimeEntries";
             Text = "Списания времени";
+            Load += FormTimeEntries_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridViewData).EndInit();
             panel1.ResumeLayout(false);
             ResumeLayout(false);

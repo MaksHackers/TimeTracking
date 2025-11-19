@@ -4,15 +4,15 @@ namespace TimeTracking.Entities;
 
 public class ContractEmployee
 {
-    public int ContractId { get; private set; }
+    public int Id { get; private set; }
     public int EmployeeId { get; private set; }
-    public ProjectPosition Position { get; private set; }
+    public string Position { get; private set; }
 
-    public static ContractEmployee CreateEntity(int contractId, int employeeId, ProjectPosition position)
+    public static ContractEmployee CreateElement(int id, int employeeId, string position)
     {
         return new ContractEmployee
         {
-            ContractId = contractId,
+            Id = id,
             EmployeeId = employeeId,
             Position = position
         };

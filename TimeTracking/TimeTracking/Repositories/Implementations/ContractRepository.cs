@@ -13,7 +13,7 @@ public class ContractRepository : IContractRepository
     {
     }
 
-    public void DeleteEmployee(int id)
+    public void DeleteContract(int id)
     {
     }
 
