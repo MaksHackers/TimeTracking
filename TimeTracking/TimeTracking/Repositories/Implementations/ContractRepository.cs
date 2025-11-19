@@ -17,17 +17,8 @@ public class ContractRepository : IContractRepository
     {
     }
 
-    public IEnumerable<Contract> ReadContracts()
+    public IEnumerable<Contract> ReadContracts(int? employeeId = null, int? projectId = null, int? managerId = null, string? client = null)
     {
         return [];
-    }
-
-    public Contract ReadPositionById(int id)
-    {
-        return Contract.CreateEntity(0, string.Empty, 0, 0, null, null, 0);
-    }
-
-    public void UpdateEmployee(Contract contracts)
-    {
     }
 }

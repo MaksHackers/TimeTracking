@@ -1,14 +1,11 @@
 ﻿using TimeTracking.Entities;
+using TimeTracking.Entities.Enums;
 
 namespace TimeTracking.Repositories;
 
 public interface ITimeEntryRepository
 {
-    IEnumerable<TimeEntry> ReadContracts(int? employeeId = null, int? contractId = null);
-
-    TimeEntry ReadPositionById(int id);
+    IEnumerable<TimeEntry> ReadTimeEntries(int? employeeId = null, int? contractId = null, ActivityType? activityType = null);
 
     void CreateTimeEntry(TimeEntry timeEntry);
-
-    void DeleteTimeEntry(int id);
 }

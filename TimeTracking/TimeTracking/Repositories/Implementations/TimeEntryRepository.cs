@@ -9,17 +9,8 @@ public class TimeEntryRepository : ITimeEntryRepository
     {
     }
 
-    public void DeleteTimeEntry(int id)
-    {
-    }
-
-    public IEnumerable<TimeEntry> ReadContracts(int? employeeId = null, int? contractId = null)
+    public IEnumerable<TimeEntry> ReadTimeEntries(int? employeeId = null, int? contractId = null, ActivityType? activityType = null)
     {
         return [];
-    }
-
-    public TimeEntry ReadPositionById(int id)
-    {
-        return TimeEntry.CreateEntity(0, 0, 0, 0, ActivityType.None);
     }
 }
